@@ -20,14 +20,18 @@
    "https://en.wikipedia.org/wiki/Oxford_University_Innovation",
    "https://en.wikipedia.org/wiki/Oxford_Science_Enterprises",
    "https://en.wikipedia.org/wiki/Graham_Richards",
-   "https://www.chem.ox.ac.uk/node/4306861"
+   "https://www.chem.ox.ac.uk/node/4306861",
+   "https://www.york.ac.uk/biology/our-staff/luke-alphey/",
+   "https://eit.org/people/professor-hagan-bayley",
+   "https://eit.org/news/professor-hagan-bayley-to-lead-bold-new-institute-at-eit-oxford-materials-and-devices-for-life-sciences",
+   "https://www.accessiontherapeutics.com/"
   ],
-  "last_verified": "2026-11-03"
+  "last_verified": "2026-12-01"
  },
  "labs": [
   {
    "pi": "Hagan Bayley",
-   "lab": "Department of Chemistry",
+   "lab": "Department of Chemistry; also Executive Director of EIT Oxford's Materials & Devices for Life Sciences institute (announced Oct 2025)",
    "known_for": "Protein nanopores for DNA sequencing",
    "silo": [
     "tools-omics"
@@ -55,7 +59,7 @@
   },
   {
    "pi": "Bent Jakobsen",
-   "lab": "(Avidex origin)",
+   "lab": "(Avidex origin); now CEO of Accession Therapeutics",
    "known_for": "Engineered soluble T-cell receptors (ImmTACs)",
    "silo": [
     "antibody",
@@ -65,8 +69,8 @@
   },
   {
    "pi": "Luke Alphey",
-   "lab": "Oxford Insect Technologies founder",
-   "known_for": "Genetically engineered self-limiting insects",
+   "lab": "Oxford Insect Technologies founder; now Professor (Chair in Genetics), Department of Biology, University of York",
+   "known_for": "Genetically engineered self-limiting insects; now at University of York",
    "silo": [
     "synbio"
    ],

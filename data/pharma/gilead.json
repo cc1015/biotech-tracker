@@ -9,7 +9,7 @@
     "ceo_since": "2019",
     "ticker": "NASDAQ:GILD",
     "website": "https://www.gilead.com",
-    "revenue_usd": 29440000000,
+    "revenue_usd": 29443000000,
     "revenue_year": "2025",
     "employees": 17000,
     "employees_year": "2025",
@@ -29,9 +29,10 @@
       "https://www.gilead.com/company",
       "https://en.wikipedia.org/wiki/List_of_largest_biomedical_companies_by_revenue",
       "https://en.wikipedia.org/wiki/Seladelpar",
-      "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results"
+      "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-fourth-quarter-and-full-year-2025-financial-results",
+      "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
     ],
-    "last_verified": "2026-11-03"
+    "last_verified": "2026-12-01"
   },
   "events": [
     {"year": "1987", "type": "founding", "counterparty": "", "via": "", "result": "Oligogen (later Gilead Sciences)", "value_usd": null, "status": "completed", "description": "Founded as Oligogen by Michael Riordan, who led it until 1996; Menlo Ventures made the first $2 million investment.", "source": "https://en.wikipedia.org/wiki/Gilead_Sciences"},

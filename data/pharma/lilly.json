@@ -18,9 +18,9 @@
      {"name": "Mounjaro", "what": "Type 2 diabetes (tirzepatide)", "revenue_usd": 22965000000, "year": "2025"},
      {"name": "Zepbound", "what": "Obesity and weight management (tirzepatide)", "revenue_usd": 13542000000, "year": "2025"},
      {"name": "Verzenio", "what": "HR+/HER2- breast cancer", "revenue_usd": 5723000000, "year": "2025"},
-     {"name": "Trulicity", "what": "Type 2 diabetes (dulaglutide)", "revenue_usd": null, "year": "2025"},
-     {"name": "Taltz", "what": "Psoriasis and psoriatic arthritis", "revenue_usd": null, "year": "2025"},
-     {"name": "Jardiance", "what": "Type 2 diabetes, heart failure, CKD", "revenue_usd": null, "year": "2025"}
+     {"name": "Trulicity", "what": "Type 2 diabetes (dulaglutide)", "revenue_usd": 4276000000, "year": "2025"},
+     {"name": "Taltz", "what": "Psoriasis and psoriatic arthritis", "revenue_usd": 3563000000, "year": "2025"},
+     {"name": "Jardiance", "what": "Type 2 diabetes, heart failure, CKD", "revenue_usd": 3432000000, "year": "2025"}
    ],
    "venture_arm": {
      "name": "Lilly Ventures",
@@ -34,9 +34,10 @@
      "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company",
      "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
      "https://www.prnewswire.com/news-releases/lilly-reports-fourth-quarter-2025-financial-results-and-provides-2026-guidance-302678376.html",
-     "https://www.prnewswire.com/news/eli-lilly-and-company/"
+     "https://www.prnewswire.com/news/eli-lilly-and-company/",
+     "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/R48.htm"
    ],
-   "last_verified": "2026-11-03"
+   "last_verified": "2026-12-01"
  },
  "events": [
    {"year": "1986", "type": "acquisition", "counterparty": "Hybritech", "via": "", "result": "", "value_usd": 350000000, "status": "completed", "description": "Bought San Diego monoclonal-antibody diagnostics pioneer Hybritech; sold it to Beckman Coulter in 1995.", "source": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company"},
@@ -79,6 +80,7 @@
    {"year": "2026", "type": "acquisition", "counterparty": "Merida Biosciences", "via": "", "result": "", "value_usd": 2875000000, "status": "pending", "description": "Agreed to buy Merida for autoimmune and allergic disease therapies; closing expected Q4 2026.", "source": "https://www.prnewswire.com/news-releases/lilly-to-acquire-merida-biosciences-to-advance-treatments-for-serious-autoimmune-and-allergic-diseases-302864686.html"},
    {"year": "2026", "type": "acquisition", "counterparty": "Calytrix Bio", "via": "", "result": "", "value_usd": 1500000000, "status": "pending", "description": "Agreed to buy private Wellesley Hills, MA biotech Calytrix for up to $1.5B in cash (undisclosed upfront plus milestones) for its preclinical biparatopic mutant-CALR antibody in essential thrombocythemia and myelofibrosis.", "source": "https://www.prnewswire.com/news-releases/calytrix-bio-enters-an-agreement-to-be-acquired-by-lilly-to-advance-outcomes-for-patients-living-with-essential-thrombocythemia-and-myelofibrosis-302940325.html"},
    {"year": "2026", "type": "stake", "counterparty": "Stipple Bio", "via": "", "result": "", "value_usd": null, "status": "completed", "description": "Undisclosed equity investment in Cambridge, MA ADC startup Stipple as part of a multi-target oncology collaboration and license worth up to $5.9B in milestones plus upfront and royalties.", "source": "https://stipple.bio/stipple-bio-announces-multi-target-multi-modality-oncology-research-collaboration-with-lilly/"},
-   {"year": "2026", "type": "acquisition", "counterparty": "LoQus23 Therapeutics", "via": "", "result": "", "value_usd": 725000000, "status": "completed", "description": "Acquired Cambridge, UK preclinical Huntington's biotech LoQus23 for up to $725M in cash (undisclosed upfront plus development and regulatory milestones) for oral MSH3 inhibitor LQT-23. Company release says it 'has been acquired'.", "source": "https://loqus23.com/loqus23-therapeutics-acquired-by-lilly-to-accelerate-development-of-novel-small-molecule-therapy-for-huntingtons-disease/"}
+   {"year": "2026", "type": "acquisition", "counterparty": "LoQus23 Therapeutics", "via": "", "result": "", "value_usd": 725000000, "status": "completed", "description": "Acquired Cambridge, UK preclinical Huntington's biotech LoQus23 for up to $725M in cash (undisclosed upfront plus development and regulatory milestones) for oral MSH3 inhibitor LQT-23. Company release says it 'has been acquired'.", "source": "https://loqus23.com/loqus23-therapeutics-acquired-by-lilly-to-accelerate-development-of-novel-small-molecule-therapy-for-huntingtons-disease/"},
+   {"year": "2026", "type": "stake", "counterparty": "Biolojic Design", "via": "", "result": "", "value_usd": null, "status": "completed", "description": "Undisclosed equity investment in Ness Ziona, Israel AI antibody designer Biolojic as part of a multi-target multibody collaboration with milestones over $1B plus upfront and royalties.", "source": "https://www.biospace.com/press-releases/biolojic-design-announces-multi-target-collaboration-with-lilly-to-discover-and-develop-multibody-therapeutics-using-biolojics-ai-driven-design-platform"}
  ]
 }

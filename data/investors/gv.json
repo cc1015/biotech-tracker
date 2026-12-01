@@ -13,7 +13,7 @@
       "Brendan Bulik-Sullivan — General Partner; life sciences",
       "David Krane — CEO & Managing Partner, GV"
     ],
-    "aum_usd": null,
+    "aum_usd": 13000000000,
     "latest_fund": {
       "name": "",
       "size_usd": null,
@@ -38,9 +38,11 @@
       "https://en.wikipedia.org/wiki/Beam_Therapeutics",
       "https://en.wikipedia.org/wiki/Prime_Medicine",
       "https://www.goodwinlaw.com/en/news-and-events/news/2020/04/04_27-rome-therapeutics-launches-with-50m-series-a",
-      "https://www.statnews.com/2025/09/22/pfizer-metsera-acquisition-obesity-weight-loss/"
+      "https://www.statnews.com/2025/09/22/pfizer-metsera-acquisition-obesity-weight-loss/",
+      "https://gv.com/about",
+      "https://gv.com/press"
     ],
-    "last_verified": "2026-11-03"
+    "last_verified": "2026-12-01"
   },
   "companies": [
     {

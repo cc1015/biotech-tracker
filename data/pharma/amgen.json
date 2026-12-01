@@ -36,9 +36,10 @@
       "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results",
       "https://www-ext.amgen.com/newsroom/press-releases/2004/11/amgen-announces-the-formation-of-amgen-ventures-venture-capital-fund-designed-to-provide-resources-to-help-advance-earlystage-biotechnology-companies-and-human-therapeutics",
       "https://globalventuring.com/corporate/powerlist-2024-samantha-palmer/",
-      "https://www.caplight.com/investor/amgenbd"
+      "https://www.caplight.com/investor/amgenbd",
+      "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
     ],
-    "last_verified": "2026-11-03"
+    "last_verified": "2026-12-01"
   },
   "events": [
     {"year": "1980", "type": "founding", "counterparty": "", "via": "", "result": "Applied Molecular Genetics (AMGen)", "value_usd": null, "status": "completed", "description": "Founded in Thousand Oaks, California, as Applied Molecular Genetics with a staff of three and venture capital backing.", "source": "https://www.amgen.com/about/amgen-history"},

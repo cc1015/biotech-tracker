@@ -7,7 +7,7 @@
   "tech_transfer_url": "https://innovation.caltech.edu/",
   "summary": "Caltech is a small, invention-heavy institute where several companies that defined whole tool categories got their start, among them automated DNA sequencing (Applied Biosystems) and microfluidics (Fluidigm), along with protein-design firms such as Xencor. Directed evolution, nanoparticle delivery, AAV capsid engineering and microbiome work from its labs continue to spin out gene-therapy, synbio and therapeutics companies, now with seed money from the institute itself.",
   "programs": [
-   "Caltech Seed fund (with Wilson Hill Ventures)",
+   "Caltech Seed fund (with Wilson Hill Ventures); renamed The Gates Investment Fund",
    "Rothenberg Innovation Initiative (RI²)",
    "Gates Grubstake Fund",
    "The Gates Investment Fund",
@@ -23,9 +23,12 @@
    "https://jacobsinstitute.caltech.edu/impact-highlights",
    "https://en.wikipedia.org/wiki/California_Institute_of_Technology",
    "https://www.bbe.caltech.edu/news/caltech-mourns-the-passing-of-president-emeritus-and-nobel-laureate-david-baltimore",
-   "https://directory.caltech.edu/personnel/mdavis"
+   "https://directory.caltech.edu/personnel/mdavis",
+   "https://innovation.caltech.edu/new-ventures/the-fund-at-caltech",
+   "https://directory.caltech.edu/personnel/deshaies",
+   "https://www.businesswire.com/news/home/20250731140486/en/Xencor-Appoints-Raymond-Deshaies-Ph.D.-to-Board-of-Directors"
   ],
-  "last_verified": "2026-11-03"
+  "last_verified": "2026-12-01"
  },
  "labs": [
   {
@@ -105,8 +108,8 @@
   },
   {
    "pi": "Raymond J. Deshaies",
-   "lab": "Biology (Deshaies Lab)",
-   "known_for": "Ubiquitin-proteasome biology; co-conceived PROTACs with Craig Crews",
+   "lab": "Biology (Deshaies Lab); left for Amgen in 2017, emeritus since 2025",
+   "known_for": "Ubiquitin-proteasome biology; co-conceived PROTACs with Craig Crews; emeritus since 2025",
    "silo": [
     "protein-degradation",
     "small-molecule"

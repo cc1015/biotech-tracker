@@ -11,8 +11,8 @@
   "website": "https://www.roche.com",
   "revenue_usd": 74400000000,
   "revenue_year": "2025",
-  "employees": 103249,
-  "employees_year": "2024",
+  "employees": 112774,
+  "employees_year": "2025",
   "therapeutic_areas": ["Oncology", "Neuroscience", "Immunology", "Ophthalmology", "Hematology", "Cardiovascular, renal & metabolism", "In-vitro diagnostics"],
   "top_products": [
    {"name": "Ocrevus", "what": "Relapsing and primary progressive multiple sclerosis", "revenue_usd": 8480000000, "year": "2025"},
@@ -25,7 +25,7 @@
   "venture_arm": {
    "name": "Roche Venture Fund",
    "founded": "2002",
-   "fund_size_usd": null,
+   "fund_size_usd": 887000000,
    "url": "https://www.roche.com/venturefund/venturefund-portfolio",
    "notable_investments": ["Foundation Medicine", "Flatiron Health", "mySugr", "Blueprint Medicines", "Sarepta Therapeutics", "Freenome"]
   },
@@ -36,9 +36,11 @@
    "https://global.pharmcube.com/news/detail/483180ca793b458187b2e04ffcc1065b",
    "https://www.roche.com/media/releases/med-cor-2022-07-21b",
    "https://www.roche.com/venturefund.html",
-   "https://ionanalytics.com/insights/mergermarket/roche-venture-fund-to-scale-up-commitments-as-holding-periods-lengthen/"
+   "https://ionanalytics.com/insights/mergermarket/roche-venture-fund-to-scale-up-commitments-as-holding-periods-lengthen/",
+   "https://xtalks.com/top-30-biggest-pharma-companies-in-2026-by-employee-number-4705/",
+   "https://www.roche.com/venturefund"
   ],
-  "last_verified": "2026-11-03"
+  "last_verified": "2026-12-01"
  },
  "events": [
   {"year": "1896", "type": "founding", "counterparty": "", "via": "", "result": "F. Hoffmann-La Roche & Co.", "value_usd": null, "status": "completed", "description": "Fritz Hoffmann-La Roche founds the company in Basel to make branded, industrially produced medicines.", "source": "https://en.wikipedia.org/wiki/Roche"},

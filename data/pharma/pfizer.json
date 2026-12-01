@@ -9,7 +9,7 @@
   "ceo_since": "2019",
   "ticker": "NYSE:PFE",
   "website": "https://www.pfizer.com",
-  "revenue_usd": 62580000000,
+  "revenue_usd": 62579000000,
   "revenue_year": "2025",
   "employees": 75000,
   "employees_year": "2025",
@@ -25,37 +25,37 @@
    {
     "name": "Eliquis",
     "what": "Anticoagulant for stroke and clot prevention",
-    "revenue_usd": 7900000000,
+    "revenue_usd": 7961000000,
     "year": "2025"
    },
    {
     "name": "Prevnar family",
     "what": "Pneumococcal conjugate vaccine",
-    "revenue_usd": 6500000000,
+    "revenue_usd": 6494000000,
     "year": "2025"
    },
    {
     "name": "Vyndaqel family",
     "what": "Transthyretin amyloid cardiomyopathy",
-    "revenue_usd": 6400000000,
+    "revenue_usd": 6380000000,
     "year": "2025"
    },
    {
     "name": "Comirnaty",
     "what": "COVID-19 mRNA vaccine (with BioNTech)",
-    "revenue_usd": 4400000000,
+    "revenue_usd": 4367000000,
     "year": "2025"
    },
    {
     "name": "Ibrance",
     "what": "HR+/HER2- metastatic breast cancer",
-    "revenue_usd": 4100000000,
+    "revenue_usd": 4122000000,
     "year": "2025"
    },
    {
     "name": "Paxlovid",
     "what": "Oral COVID-19 antiviral",
-    "revenue_usd": 2400000000,
+    "revenue_usd": 2362000000,
     "year": "2025"
    }
   ],
@@ -77,9 +77,11 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Pfizer",
    "https://www.biospace.com/pfizer-to-expand-venture-investing-with-600-million-commitment-to-pfizer-ventures",
-   "https://pharmaphorum.com/news/pfizer-expands-venture-arm-cash-boost/"
+   "https://pharmaphorum.com/news/pfizer-expands-venture-arm-cash-boost/",
+   "https://annualreview.pfizer.com/",
+   "https://investors.pfizer.com/why-invest-our-story/default.aspx"
   ],
-  "last_verified": "2026-11-03"
+  "last_verified": "2026-12-01"
  },
  "events": [
   {
