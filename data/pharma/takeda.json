@@ -11,18 +11,18 @@
     "website": "https://www.takeda.com",
     "revenue_usd": 29310000000,
     "revenue_year": "2025",
-    "employees": 49095,
-    "employees_year": "2023",
+    "employees": 47029,
+    "employees_year": "2026",
     "therapeutic_areas": ["Gastrointestinal and inflammation", "Rare diseases", "Plasma-derived therapies", "Oncology", "Neuroscience", "Vaccines"],
     "top_products": [
       {"name": "Entyvio", "what": "Ulcerative colitis and Crohn's disease", "revenue_usd": 6230000000, "year": "2025"},
+      {"name": "Immunoglobulin portfolio (Gammagard Liquid/Kiovig, HyQvia, Cuvitru)", "what": "Plasma-derived antibody replacement for immunodeficiencies, CIDP and MMN", "revenue_usd": 4944000000, "year": "2025"},
       {"name": "Takhzyro", "what": "Hereditary angioedema attack prevention", "revenue_usd": 1460000000, "year": "2025"},
-      {"name": "Velcade", "what": "Multiple myeloma and mantle cell lymphoma", "revenue_usd": null, "year": ""},
-      {"name": "Ninlaro", "what": "Multiple myeloma", "revenue_usd": null, "year": ""},
-      {"name": "Iclusig", "what": "Ph+ chronic myeloid and acute lymphoblastic leukemia", "revenue_usd": null, "year": ""},
-      {"name": "Eohilia", "what": "Eosinophilic esophagitis", "revenue_usd": null, "year": ""}
+      {"name": "Vyvanse/Elvanse", "what": "ADHD and binge eating disorder (US generics since 2023)", "revenue_usd": 1271000000, "year": "2025"},
+      {"name": "Gattex/Revestive", "what": "Short bowel syndrome", "revenue_usd": 911000000, "year": "2025"},
+      {"name": "Takecab/Vocinti", "what": "Acid-related diseases (vonoprazan)", "revenue_usd": 899000000, "year": "2025"}
     ],
-    "venture_arm": {"name": "Takeda Ventures", "founded": "", "fund_size_usd": null, "url": "https://www.takedaventures.com/", "notable_investments": []},
+    "venture_arm": {"name": "Takeda Ventures", "founded": "2001", "fund_size_usd": null, "url": "https://www.takedaventures.com/", "notable_investments": []},
     "summary": "Takeda is Japan's largest drugmaker, tracing its roots to a 1781 Osaka medicine shop. It globalized through the purchases of Millennium (2008) and Nycomed (2011), then transformed itself with the roughly $62 billion takeover of Shire in 2019, followed by a string of divestitures to pay down debt. Its focus is now gastroenterology, rare diseases, plasma-derived therapies, oncology, neuroscience and vaccines.",
     "sources": [
       "https://en.wikipedia.org/wiki/Takeda_Pharmaceutical_Company",
@@ -32,9 +32,11 @@
       "https://en.wikipedia.org/wiki/List_of_largest_biomedical_companies_by_revenue",
       "https://en.wikipedia.org/wiki/Vedolizumab",
       "https://en.wikipedia.org/wiki/Lanadelumab",
-      "https://www.sec.gov/Archives/edgar/data/0001395064/000139506426000177/tak-20260331.htm"
+      "https://www.sec.gov/Archives/edgar/data/0001395064/000139506426000177/tak-20260331.htm",
+      "https://assets-dam.takeda.com/image/upload/Global/Investor/ASR/E_FY25_ASR.pdf",
+      "https://www.takeda.com/what-we-do/research-and-development/takeda-ventures/"
     ],
-    "last_verified": "2026-11-03"
+    "last_verified": "2026-12-01"
   },
   "events": [
     {"year": "1985", "type": "joint-venture", "counterparty": "Abbott Laboratories", "via": "", "result": "TAP Pharmaceuticals Inc.", "value_usd": null, "status": "completed", "description": "Formed TAP Pharmaceuticals as a 50:50 U.S. venture with Abbott (roots in a 1977 partnership); sold Lupron and Prevacid.", "source": "https://www.takeda.com/who-we-are/company-information/history/"},

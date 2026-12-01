@@ -41,7 +41,7 @@
      "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_1.htm",
      "https://www.sec.gov/Archives/edgar/data/0001114448/000111444826000004/nvs-20251231.htm"
    ],
-   "last_verified": "2026-11-03"
+   "last_verified": "2026-12-01"
  },
  "events": [
    {"year": "1994", "type": "acquisition", "counterparty": "Gerber Products", "via": "Sandoz", "result": "", "value_usd": 3700000000, "status": "completed", "description": "Sandoz bought US baby-food maker Gerber for $53 per share in cash.", "source": "https://www.sec.gov/Archives/edgar/data/0000041130/000004113094000017/0000041130-94-000017.txt"},

@@ -7,7 +7,7 @@
   "tech_transfer_url": "https://www.broadinstitute.org/osap",
   "summary": "The Broad couples large-scale genomics with genome-editing pioneers such as Feng Zhang and David Liu, whose CRISPR, base-editing and prime-editing patents underpin a cluster of public gene-editing companies. It also licenses AAV capsids, spatial and screening tools, and cancer-genomics know-how that seeded companies like Foundation Medicine.",
   "programs": [
-   "Merkin Institute of Transformative Technologies in Healthcare",
+   "Merkin Institute for Transformative Technologies in Healthcare",
    "Broad Clinical Labs",
    "Cancer Dependency Map Consortium",
    "Deerfield Management therapeutics partnership",
@@ -23,9 +23,10 @@
    "https://www.broadinstitute.org/bios/stuart-l-schreiber",
    "https://www.statnews.com/2025/11/04/arena-bioworks-research-institute-shuts-down/",
    "https://www.biospace.com/roche-s-sandra-horning-to-retire-eli-lilly-s-levi-garraway-tapped-to-fill-her-shoes",
-   "https://en.wikipedia.org/wiki/Sekar_Kathiresan"
+   "https://en.wikipedia.org/wiki/Sekar_Kathiresan",
+   "https://www.broadinstitute.org/merkin-institute-transformative-technologies-healthcare"
   ],
-  "last_verified": "2026-11-03"
+  "last_verified": "2026-12-01"
  },
  "labs": [
   {

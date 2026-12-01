@@ -26,9 +26,11 @@
    "https://en.wikipedia.org/wiki/James_Wilson_(scientist)",
    "https://en.wikipedia.org/wiki/Tisagenlecleucel",
    "https://en.wikipedia.org/wiki/Spark_Therapeutics",
-   "https://www.nasonline.org/directory-entry/jean-bennett-2net24/"
+   "https://www.nasonline.org/directory-entry/jean-bennett-2net24/",
+   "https://pci.upenn.edu/?p=19810",
+   "https://www.biopharmadive.com/news/jim-wilson-upenn-depart-gemma-bio-franklin-biolabs-gene-therapy/723110/"
   ],
-  "last_verified": "2026-11-03"
+  "last_verified": "2026-12-01"
  },
  "labs": [
   {
@@ -60,8 +62,8 @@
   },
   {
    "pi": "James M. Wilson",
-   "lab": "Penn Gene Therapy Program (former director)",
-   "known_for": "AAV vector discovery (e.g., AAV9) and gene therapy",
+   "lab": "Penn Gene Therapy Program (former director); left Penn in 2024 to become CEO of GEMMA Biotherapeutics",
+   "known_for": "AAV vector discovery (e.g., AAV9) and gene therapy; left Penn in 2024 (GEMMA Biotherapeutics)",
    "silo": [
     "gene-therapy"
    ],

@@ -23,9 +23,11 @@
    "https://sparkmed.stanford.edu/fda-approves-drug-developed-through-spark/",
    "https://en.wikipedia.org/wiki/Stanley_Norman_Cohen",
    "https://profiles.stanford.edu/james-spudich",
-   "https://profiles.stanford.edu/stephen-quake"
+   "https://profiles.stanford.edu/stephen-quake",
+   "https://www.admin.ch/en/newnsb/zjyowJECuGkblhupmGZs5",
+   "https://brc.ch/stephen-quake-appointed-as-brcch-professor-of-biophysics-and-biomedical-engineering/"
   ],
-  "last_verified": "2026-11-03"
+  "last_verified": "2026-12-01"
  },
  "labs": [
   {
@@ -40,8 +42,8 @@
   },
   {
    "pi": "Stephen Quake",
-   "lab": "Bioengineering / Applied Physics; on leave Oct 2026–Jun 2027",
-   "known_for": "Microfluidics, single-molecule sequencing, cell-free DNA diagnostics",
+   "lab": "Bioengineering / Applied Physics; on leave Oct 2026–Jun 2027; appointed Full Professor at ETH Zurich (D-BSSE / BRCCH Basel) from Aug 2026",
+   "known_for": "Microfluidics, single-molecule sequencing, cell-free DNA diagnostics; joining ETH Zurich in 2026",
    "silo": [
     "diagnostics",
     "tools-omics"

@@ -9,7 +9,7 @@
   "programs": [
    "Dana-Farber Accelerator (founded 2010 as Herzstein Accelerator Fund)",
    "Center for Protein Degradation (with Deerfield Management)",
-   "DFCI LAUNCHPAD Center for Antibody Discovery"
+   "DFCI LAUNCHPAD (Lab for Antibody & Nanobody Phage Display & Discovery)"
   ],
   "website": "https://www.dana-farber.org",
   "sources": [
@@ -18,9 +18,10 @@
    "https://innovations.dana-farber.org/our-team/leadership/",
    "https://en.wikipedia.org/wiki/Dana%E2%80%93Farber_Cancer_Institute",
    "https://en.wikipedia.org/wiki/Nathanael_Gray",
-   "https://en.wikipedia.org/wiki/Cigall_Kadoch"
+   "https://en.wikipedia.org/wiki/Cigall_Kadoch",
+   "https://www.dana-farber.org/research/departments-centers/antibody-based-immunotherapies-discovery-to-translation/launchpad"
   ],
-  "last_verified": "2026-11-03"
+  "last_verified": "2026-12-01"
  },
  "labs": [
   {
