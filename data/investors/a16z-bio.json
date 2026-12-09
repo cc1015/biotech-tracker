@@ -545,6 +545,21 @@
       "outcome": "",
       "outcome_value_usd": null,
       "source": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round"
+    },
+    {
+      "name": "Valkai",
+      "launched": "2024",
+      "role": "led",
+      "silo": [
+        "ai-discovery",
+        "precision-data"
+      ],
+      "product": "AI agent systems for drug development workflows; a16z (Sarah Wang, GP) co-led rounds totaling >$250M with Sequoia and Index (Dec 2026)",
+      "status": "private",
+      "outcome": "",
+      "outcome_value_usd": null,
+      "source": "https://finance.yahoo.com/healthcare/articles/valkai-raises-250m-accelerate-development-150000068.html",
+      "founding_unconfirmed": false
     }
   ]
 }

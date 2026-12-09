@@ -478,6 +478,17 @@
    "status": "pending",
    "description": "Agreed to buy ophthalmology biotech Ollin and its Phase 3 VEGF/Ang2 bispecific OLN324 for $2.2B upfront plus up to ~$1.125B in milestones; Blackstone Life Sciences to fund Phase 3 with $750M. Close expected by end of 2026.",
    "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology"
+  },
+  {
+   "year": "2026",
+   "type": "stake",
+   "counterparty": "Georgiamune",
+   "via": "Johnson & Johnson Innovation - JJDC",
+   "result": "",
+   "value_usd": null,
+   "status": "completed",
+   "description": "JJDC co-led (with Mubadala Capital) the $95M Series B of Gaithersburg, MD immune-signaling biotech Georgiamune.",
+   "source": "https://finance.yahoo.com/healthcare/articles/georgiamune-announces-95-million-series-220000979.html"
   }
  ]
 }

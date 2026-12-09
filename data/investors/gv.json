@@ -275,10 +275,10 @@
         "adc"
       ],
       "product": "Multi-modality oncology, immunology and neurology medicines",
-      "status": "private",
-      "outcome": "",
+      "status": "public",
+      "outcome": "Listed on Nasdaq (TRLN) via reverse merger with Standard BioTools, completed 2026-12-08 (>$900M cash)",
       "outcome_value_usd": null,
-      "source": "https://medcitynews.com/2025/09/biotech-startup-treeline-biosciences-cancer-drug-discovery/"
+      "source": "https://www.sec.gov/Archives/edgar/data/0001162194/000119312526490415/d11490dex991.htm"
     },
     {
       "name": "Gate Bioscience",
