@@ -560,6 +560,30 @@
       "outcome_value_usd": null,
       "source": "https://finance.yahoo.com/healthcare/articles/valkai-raises-250m-accelerate-development-150000068.html",
       "founding_unconfirmed": false
+    },
+    {
+      "name": "Kaon",
+      "launched": "2026",
+      "role": "led",
+      "silo": [],
+      "product": "UCSF BCI company; a16z first institutional investor and co-led $265M launch financing with UC Investments (Dec 2026)",
+      "status": "private",
+      "outcome": "",
+      "outcome_value_usd": null,
+      "source": "https://www.morningstar.com/news/business-wire/20261209592296/kaon-emerges-from-stealth-with-265-million-to-decipher-the-brains-neural-code"
+    },
+    {
+      "name": "Tacit Labs",
+      "launched": "2025",
+      "role": "led",
+      "silo": [
+        "ai-discovery"
+      ],
+      "product": "Evaluation/agent frameworks for AI drug discovery; a16z co-led $48M Series A with Sequoia (Dec 2026)",
+      "status": "private",
+      "outcome": "",
+      "outcome_value_usd": null,
+      "source": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/"
     }
   ]
 }
