@@ -519,6 +519,18 @@
    "outcome_value_usd": null,
    "source": "https://stipple.bio/stipple-bio-announces-multi-target-multi-modality-oncology-research-collaboration-with-lilly/",
    "origin_unconfirmed": true
+  },
+  {
+   "name": "Kaon",
+   "year": "2026",
+   "pi": "Edward (Eddie) Chang",
+   "silo": [],
+   "product": "Implantable wireless brain-computer interface with AI decoding to restore speech; $265M at launch co-led by a16z and UC Investments (Dec 2026)",
+   "builder": "",
+   "status": "private",
+   "outcome": "",
+   "outcome_value_usd": null,
+   "source": "https://www.morningstar.com/news/business-wire/20261209592296/kaon-emerges-from-stealth-with-265-million-to-decipher-the-brains-neural-code"
   }
  ]
 }
