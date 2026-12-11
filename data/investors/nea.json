@@ -491,6 +491,19 @@
    "outcome": "",
    "outcome_value_usd": null,
    "source": "https://vitrivaxbio.com/vitrivax-announces-87-million-series-c-financing-to-advance-lyme-disease-vaccine-candidate/"
+  },
+  {
+   "name": "Niroda Therapeutics",
+   "launched": "2025",
+   "role": "participated",
+   "silo": [
+    "small-molecule"
+   ],
+   "product": "Non-opioid NaV1.8/NaV1.7 pain drugs; lead NR-2501 entering Phase 2",
+   "status": "private",
+   "outcome": "",
+   "outcome_value_usd": null,
+   "source": "https://www.biospace.com/press-releases/niroda-therapeutics-launches-with-195-million-in-financing-to-advance-clinical-stage-pipeline-of-non-opioid-pain-medicines"
   }
  ]
 }
