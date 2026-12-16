@@ -202,6 +202,21 @@
    "outcome": "",
    "outcome_value_usd": null,
    "source": "https://www.nvidia.com/en-us/startups/nventures/"
+  },
+  {
+   "name": "Terray Therapeutics",
+   "launched": "2024",
+   "role": "led",
+   "silo": [
+    "ai-discovery",
+    "small-molecule"
+   ],
+   "product": "Chip-measured binding data plus generative AI (tNova) for small-molecule drugs",
+   "status": "private",
+   "outcome": "",
+   "outcome_value_usd": null,
+   "source": "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street/",
+   "note": "Co-led $120M Series B (Oct 2024, with Bedford Ridge; Fierce); NVIDIA named as investor in $157M Series C (Dec 2026)."
   }
  ]
 }
