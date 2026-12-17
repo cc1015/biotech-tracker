@@ -489,6 +489,17 @@
    "status": "completed",
    "description": "JJDC co-led (with Mubadala Capital) the $95M Series B of Gaithersburg, MD immune-signaling biotech Georgiamune.",
    "source": "https://finance.yahoo.com/healthcare/articles/georgiamune-announces-95-million-series-220000979.html"
+  },
+  {
+   "year": "2026",
+   "type": "stake",
+   "counterparty": "Airfield Bio",
+   "via": "Johnson & Johnson Innovation - JJDC",
+   "result": "",
+   "value_usd": null,
+   "status": "completed",
+   "description": "JJDC joined the $285M Series A (co-led by RA Capital and Forbion) of Cambridge, MA COPD/asthma biotech Airfield Bio.",
+   "source": "https://www.biospace.com/press-releases/airfield-bio-launches-with-285-million-series-a-to-advance-novel-best-in-class-biologic-therapies-in-immunology-and-inflammation"
   }
  ]
 }
