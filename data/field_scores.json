@@ -1,35 +1,35 @@
 {
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "windows": {
   "current": [
-   "2026-09-05",
-   "2026-12-03"
+   "2026-09-06",
+   "2026-12-04"
   ],
   "previous": [
-   "2026-06-07",
-   "2026-09-04"
+   "2026-06-08",
+   "2026-09-05"
   ],
   "uptake": [
-   "2025-06-17",
-   "2026-06-17"
+   "2025-06-18",
+   "2026-06-18"
   ]
  },
  "baseline": {
-  "articles": 614721,
-  "articles_prev": 604455
+  "articles": 615618,
+  "articles_prev": 610735
  },
  "top_citedness": 10.0,
  "cited_min": 5,
  "silos": {
   "ai-discovery": {
-   "articles": 920,
-   "articles_prev": 942,
-   "old": 3773,
-   "old_cited": 1062,
+   "articles": 925,
+   "articles_prev": 944,
+   "old": 3763,
+   "old_cited": 1060,
    "preprints": 387,
    "preprints_prev": 325,
-   "mean_log_citedness": 1.618,
-   "top_share": 0.121,
+   "mean_log_citedness": 1.619,
+   "top_share": 0.12,
    "top_journals": [
     [
      "Nature Communications",
@@ -57,9 +57,9 @@
      16.6
     ]
    ],
-   "growth": -0.04,
+   "growth": -0.028,
    "preprint_growth": 0.191,
-   "uptake": 0.281,
+   "uptake": 0.282,
    "parts": {
     "preprints": 83,
     "growth": 6,
@@ -69,14 +69,14 @@
    "score": 54
   },
   "foundation-models": {
-   "articles": 1627,
-   "articles_prev": 1448,
-   "old": 4157,
-   "old_cited": 1468,
+   "articles": 1646,
+   "articles_prev": 1453,
+   "old": 4155,
+   "old_cited": 1474,
    "preprints": 71,
    "preprints_prev": 58,
-   "mean_log_citedness": 1.799,
-   "top_share": 0.234,
+   "mean_log_citedness": 1.8,
+   "top_share": 0.232,
    "top_journals": [
     [
      "Nature Communications",
@@ -84,14 +84,14 @@
      20.7
     ],
     [
-     "Pattern Recognition",
-     16,
-     12.0
-    ],
-    [
      "IEEE Transactions on Pattern Analysis and Machine Intelligence",
      15,
      28.4
+    ],
+    [
+     "Pattern Recognition",
+     15,
+     12.0
     ],
     [
      "npj Digital Medicine",
@@ -99,14 +99,14 @@
      27.8
     ],
     [
-     "Medical Image Analysis",
-     11,
-     21.9
+     "Expert Systems with Applications",
+     12,
+     13.2
     ]
    ],
-   "growth": 0.105,
+   "growth": 0.124,
    "preprint_growth": 0.224,
-   "uptake": 0.353,
+   "uptake": 0.355,
    "parts": {
     "preprints": 92,
     "growth": 62,
@@ -116,18 +116,18 @@
    "score": 86
   },
   "gene-editing": {
-   "articles": 3550,
-   "articles_prev": 3270,
+   "articles": 3563,
+   "articles_prev": 3278,
    "old": 13832,
-   "old_cited": 3457,
+   "old_cited": 3460,
    "preprints": 61,
    "preprints_prev": 75,
-   "mean_log_citedness": 1.587,
-   "top_share": 0.146,
+   "mean_log_citedness": 1.591,
+   "top_share": 0.145,
    "top_journals": [
     [
      "Nature Communications",
-     34,
+     35,
      20.7
     ],
     [
@@ -151,26 +151,26 @@
      13.6
     ]
    ],
-   "growth": 0.067,
+   "growth": 0.078,
    "preprint_growth": -0.187,
    "uptake": 0.25,
    "parts": {
     "preprints": 17,
-    "growth": 50,
-    "quality": 61,
-    "uptake": 53
+    "growth": 56,
+    "quality": 58,
+    "uptake": 50
    },
    "score": 45
   },
   "gene-therapy": {
-   "articles": 1664,
-   "articles_prev": 1670,
+   "articles": 1680,
+   "articles_prev": 1672,
    "old": 6906,
-   "old_cited": 1525,
+   "old_cited": 1530,
    "preprints": 31,
    "preprints_prev": 25,
-   "mean_log_citedness": 1.454,
-   "top_share": 0.106,
+   "mean_log_citedness": 1.457,
+   "top_share": 0.107,
    "top_journals": [
     [
      "Advanced Science",
@@ -198,26 +198,26 @@
      12.0
     ]
    ],
-   "growth": -0.02,
+   "growth": -0.003,
    "preprint_growth": 0.24,
-   "uptake": 0.221,
+   "uptake": 0.222,
    "parts": {
     "preprints": 100,
-    "growth": 12,
+    "growth": 25,
     "quality": 41,
     "uptake": 38
    },
-   "score": 48
+   "score": 51
   },
   "rna": {
-   "articles": 2965,
-   "articles_prev": 2774,
-   "old": 10950,
-   "old_cited": 2740,
+   "articles": 2961,
+   "articles_prev": 2798,
+   "old": 10966,
+   "old_cited": 2756,
    "preprints": 90,
    "preprints_prev": 81,
-   "mean_log_citedness": 1.66,
-   "top_share": 0.146,
+   "mean_log_citedness": 1.671,
+   "top_share": 0.148,
    "top_journals": [
     [
      "Journal of Controlled Release",
@@ -231,7 +231,7 @@
     ],
     [
      "Nature Communications",
-     19,
+     20,
      20.7
     ],
     [
@@ -240,41 +240,36 @@
      13.1
     ],
     [
-     "Phytomedicine",
-     14,
-     12.3
+     "Journal of Nanobiotechnology",
+     13,
+     16.5
     ]
    ],
-   "growth": 0.051,
+   "growth": 0.05,
    "preprint_growth": 0.111,
-   "uptake": 0.25,
+   "uptake": 0.251,
    "parts": {
     "preprints": 67,
     "growth": 44,
-    "quality": 74,
-    "uptake": 53
+    "quality": 75,
+    "uptake": 56
    },
    "score": 60
   },
   "cell-therapy": {
-   "articles": 4568,
-   "articles_prev": 3196,
-   "old": 14350,
-   "old_cited": 2914,
+   "articles": 4565,
+   "articles_prev": 3206,
+   "old": 14333,
+   "old_cited": 2915,
    "preprints": 21,
    "preprints_prev": 34,
-   "mean_log_citedness": 1.265,
-   "top_share": 0.074,
+   "mean_log_citedness": 1.267,
+   "top_share": 0.075,
    "top_journals": [
     [
      "Journal of Translational Medicine",
-     23,
+     22,
      10.7
-    ],
-    [
-     "Nature Communications",
-     13,
-     20.7
     ],
     [
      "MedComm",
@@ -282,40 +277,45 @@
      14.3
     ],
     [
+     "Nature Communications",
+     12,
+     20.7
+    ],
+    [
      "Journal of Hematology & Oncology",
      11,
      33.5
     ],
     [
-     "Advanced Science",
+     "Science Advances",
      10,
-     13.6
+     16.6
     ]
    ],
-   "growth": 0.405,
+   "growth": 0.413,
    "preprint_growth": -0.382,
    "uptake": 0.203,
    "parts": {
     "preprints": 8,
-    "growth": 100,
-    "quality": 10,
+    "growth": 94,
+    "quality": 11,
     "uptake": 19
    },
-   "score": 34
+   "score": 33
   },
   "antibody": {
-   "articles": 3754,
-   "articles_prev": 3106,
-   "old": 13863,
-   "old_cited": 2472,
+   "articles": 3724,
+   "articles_prev": 3150,
+   "old": 13840,
+   "old_cited": 2480,
    "preprints": 100,
    "preprints_prev": 117,
-   "mean_log_citedness": 1.319,
-   "top_share": 0.072,
+   "mean_log_citedness": 1.33,
+   "top_share": 0.073,
    "top_journals": [
     [
      "Nature Communications",
-     16,
+     17,
      20.7
     ],
     [
@@ -339,9 +339,9 @@
      16.6
     ]
    ],
-   "growth": 0.188,
+   "growth": 0.173,
    "preprint_growth": -0.145,
-   "uptake": 0.178,
+   "uptake": 0.179,
    "parts": {
     "preprints": 25,
     "growth": 81,
@@ -351,14 +351,14 @@
    "score": 32
   },
   "adc": {
-   "articles": 1253,
-   "articles_prev": 879,
-   "old": 3968,
-   "old_cited": 860,
+   "articles": 1255,
+   "articles_prev": 880,
+   "old": 3974,
+   "old_cited": 862,
    "preprints": 2,
    "preprints_prev": 4,
-   "mean_log_citedness": 1.393,
-   "top_share": 0.094,
+   "mean_log_citedness": 1.394,
+   "top_share": 0.095,
    "top_journals": [
     [
      "The Lancet",
@@ -366,9 +366,9 @@
      19.7
     ],
     [
-     "Cancer Treatment Reviews",
-     7,
-     10.9
+     "Nature Reviews Clinical Oncology",
+     6,
+     40.0
     ],
     [
      "Journal of Hematology & Oncology",
@@ -376,36 +376,36 @@
      33.5
     ],
     [
+     "Cancer Treatment Reviews",
+     6,
+     10.9
+    ],
+    [
      "Journal of Translational Medicine",
      5,
      10.7
-    ],
-    [
-     "Nature Reviews Clinical Oncology",
-     5,
-     40.0
     ]
    ],
-   "growth": 0.402,
+   "growth": 0.415,
    "preprint_growth": null,
    "uptake": 0.217,
    "parts": {
     "preprints": null,
-    "growth": 94,
-    "quality": 31,
+    "growth": 100,
+    "quality": 34,
     "uptake": 31
    },
-   "score": 52
+   "score": 55
   },
   "radiopharma": {
-   "articles": 772,
-   "articles_prev": 773,
-   "old": 3223,
-   "old_cited": 499,
+   "articles": 779,
+   "articles_prev": 778,
+   "old": 3218,
+   "old_cited": 498,
    "preprints": 1,
    "preprints_prev": 3,
-   "mean_log_citedness": 1.288,
-   "top_share": 0.038,
+   "mean_log_citedness": 1.29,
+   "top_share": 0.037,
    "top_journals": [
     [
      "Advanced Science",
@@ -433,26 +433,26 @@
      10.7
     ]
    ],
-   "growth": -0.018,
+   "growth": -0.007,
    "preprint_growth": null,
    "uptake": 0.155,
    "parts": {
     "preprints": null,
-    "growth": 22,
+    "growth": 19,
     "quality": 3,
     "uptake": 0
    },
-   "score": 8
+   "score": 7
   },
   "protein-degradation": {
-   "articles": 844,
-   "articles_prev": 804,
-   "old": 3137,
+   "articles": 843,
+   "articles_prev": 809,
+   "old": 3135,
    "old_cited": 915,
    "preprints": 15,
    "preprints_prev": 9,
-   "mean_log_citedness": 1.78,
-   "top_share": 0.21,
+   "mean_log_citedness": 1.786,
+   "top_share": 0.212,
    "top_journals": [
     [
      "Advanced Science",
@@ -466,7 +466,7 @@
     ],
     [
      "Journal of the American Chemical Society",
-     6,
+     7,
      17.7
     ],
     [
@@ -480,7 +480,7 @@
      13.2
     ]
    ],
-   "growth": 0.032,
+   "growth": 0.034,
    "preprint_growth": null,
    "uptake": 0.292,
    "parts": {
@@ -492,14 +492,14 @@
    "score": 68
   },
   "small-molecule": {
-   "articles": 3007,
-   "articles_prev": 2586,
-   "old": 11354,
-   "old_cited": 1959,
+   "articles": 2993,
+   "articles_prev": 2607,
+   "old": 11351,
+   "old_cited": 1967,
    "preprints": 33,
    "preprints_prev": 36,
-   "mean_log_citedness": 1.352,
-   "top_share": 0.069,
+   "mean_log_citedness": 1.356,
+   "top_share": 0.068,
    "top_journals": [
     [
      "Signal Transduction and Targeted Therapy",
@@ -517,45 +517,45 @@
      10.7
     ],
     [
+     "Cell Death and Disease",
+     8,
+     12.9
+    ],
+    [
      "Advanced Science",
      8,
      13.6
-    ],
-    [
-     "Cell Death and Disease",
-     7,
-     12.9
     ]
    ],
-   "growth": 0.143,
+   "growth": 0.139,
    "preprint_growth": -0.083,
    "uptake": 0.173,
    "parts": {
     "preprints": 33,
-    "growth": 69,
+    "growth": 72,
     "quality": 12,
     "uptake": 6
    },
-   "score": 30
+   "score": 31
   },
   "microbiome": {
-   "articles": 1933,
-   "articles_prev": 2030,
-   "old": 8159,
+   "articles": 1938,
+   "articles_prev": 2041,
+   "old": 8141,
    "old_cited": 2502,
    "preprints": 99,
    "preprints_prev": 90,
-   "mean_log_citedness": 1.635,
-   "top_share": 0.119,
+   "mean_log_citedness": 1.639,
+   "top_share": 0.118,
    "top_journals": [
     [
      "Gut Microbes",
-     33,
+     32,
      17.8
     ],
     [
      "Microbiome",
-     11,
+     12,
      16.8
     ],
     [
@@ -574,30 +574,30 @@
      14.7
     ]
    ],
-   "growth": -0.064,
+   "growth": -0.058,
    "preprint_growth": 0.1,
    "uptake": 0.307,
    "parts": {
     "preprints": 58,
     "growth": 0,
-    "quality": 60,
+    "quality": 56,
     "uptake": 81
    },
-   "score": 50
+   "score": 49
   },
   "synbio": {
-   "articles": 996,
-   "articles_prev": 997,
-   "old": 3984,
-   "old_cited": 1286,
+   "articles": 997,
+   "articles_prev": 998,
+   "old": 3978,
+   "old_cited": 1285,
    "preprints": 9,
    "preprints_prev": 21,
-   "mean_log_citedness": 1.913,
+   "mean_log_citedness": 1.914,
    "top_share": 0.172,
    "top_journals": [
     [
      "Biotechnology Advances",
-     31,
+     32,
      16.2
     ],
     [
@@ -607,7 +607,7 @@
     ],
     [
      "Nature Communications",
-     10,
+     9,
      20.7
     ],
     [
@@ -621,26 +621,26 @@
      11.6
     ]
    ],
-   "growth": -0.018,
+   "growth": -0.009,
    "preprint_growth": -0.571,
    "uptake": 0.323,
    "parts": {
     "preprints": 0,
-    "growth": 22,
+    "growth": 12,
     "quality": 94,
     "uptake": 88
    },
-   "score": 51
+   "score": 48
   },
   "tools-omics": {
-   "articles": 5323,
-   "articles_prev": 4462,
-   "old": 16919,
-   "old_cited": 4135,
+   "articles": 5249,
+   "articles_prev": 4570,
+   "old": 16925,
+   "old_cited": 4144,
    "preprints": 179,
    "preprints_prev": 159,
-   "mean_log_citedness": 1.621,
-   "top_share": 0.15,
+   "mean_log_citedness": 1.642,
+   "top_share": 0.153,
    "top_journals": [
     [
      "Advanced Science",
@@ -654,7 +654,7 @@
     ],
     [
      "Nature Communications",
-     54,
+     53,
      20.7
     ],
     [
@@ -663,30 +663,30 @@
      10.3
     ],
     [
-     "Cancer Letters",
-     21,
-     11.0
+     "npj Precision Oncology",
+     22,
+     12.5
     ]
    ],
-   "growth": 0.173,
+   "growth": 0.139,
    "preprint_growth": 0.126,
-   "uptake": 0.244,
+   "uptake": 0.245,
    "parts": {
     "preprints": 75,
-    "growth": 75,
-    "quality": 72,
+    "growth": 72,
+    "quality": 75,
     "uptake": 44
    },
    "score": 66
   },
   "diagnostics": {
-   "articles": 2332,
-   "articles_prev": 1655,
-   "old": 7259,
-   "old_cited": 1481,
+   "articles": 2323,
+   "articles_prev": 1672,
+   "old": 7251,
+   "old_cited": 1489,
    "preprints": 21,
    "preprints_prev": 20,
-   "mean_log_citedness": 1.373,
+   "mean_log_citedness": 1.378,
    "top_share": 0.075,
    "top_journals": [
     [
@@ -715,26 +715,26 @@
      20.7
     ]
    ],
-   "growth": 0.386,
+   "growth": 0.378,
    "preprint_growth": 0.05,
-   "uptake": 0.204,
+   "uptake": 0.205,
    "parts": {
     "preprints": 50,
     "growth": 88,
-    "quality": 25,
+    "quality": 24,
     "uptake": 25
    },
    "score": 47
   },
   "lab-automation": {
-   "articles": 42,
+   "articles": 43,
    "articles_prev": 42,
-   "old": 111,
+   "old": 110,
    "old_cited": 43,
    "preprints": 9,
    "preprints_prev": 7,
-   "mean_log_citedness": 1.514,
-   "top_share": 0.095,
+   "mean_log_citedness": 1.528,
+   "top_share": 0.093,
    "top_journals": [
     [
      "Cell",
@@ -757,26 +757,26 @@
      10.4
     ]
    ],
-   "growth": -0.017,
+   "growth": 0.016,
    "preprint_growth": null,
-   "uptake": 0.387,
+   "uptake": 0.391,
    "parts": {
     "preprints": null,
     "growth": 31,
-    "quality": 41,
+    "quality": 38,
     "uptake": 100
    },
-   "score": 57
+   "score": 56
   },
   "longevity": {
-   "articles": 1739,
-   "articles_prev": 1571,
-   "old": 5634,
-   "old_cited": 1560,
+   "articles": 1723,
+   "articles_prev": 1597,
+   "old": 5637,
+   "old_cited": 1561,
    "preprints": 390,
    "preprints_prev": 397,
-   "mean_log_citedness": 1.684,
-   "top_share": 0.143,
+   "mean_log_citedness": 1.696,
+   "top_share": 0.145,
    "top_journals": [
     [
      "Ageing Research Reviews",
@@ -790,7 +790,7 @@
     ],
     [
      "Antioxidants",
-     11,
+     12,
      10.3
     ],
     [
@@ -804,16 +804,16 @@
      11.8
     ]
    ],
-   "growth": 0.088,
+   "growth": 0.07,
    "preprint_growth": -0.018,
    "uptake": 0.277,
    "parts": {
     "preprints": 42,
-    "growth": 56,
-    "quality": 72,
+    "growth": 50,
+    "quality": 74,
     "uptake": 62
    },
-   "score": 58
+   "score": 57
   }
  }
 }
